@@ -31,7 +31,6 @@ function Hero() {
             width="1264" height="842"
             className="w-full rounded-2xl"
           />
-          <figcaption className="mt-2 text-right text-sm text-white/70">Photo: Summit Ranjit Photography (edited)</figcaption>
         </figure>
         <div>
           <h1 className="font-display text-6xl leading-[0.92] font-extrabold tracking-tight sm:text-7xl">
