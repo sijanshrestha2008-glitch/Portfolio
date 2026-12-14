@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #17151f;
+  --color-bead: #a81f2d;
+  --color-marigold: #e9981f;
+  --color-paper: #f7f7f5;
+  --font-display: "Bricolage Grotesque Variable", sans-serif;
+  --font-sans: "Figtree Variable", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-ink; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+}
+
+@utility wrap {
+  @apply mx-auto w-full max-w-7xl px-5 md:px-10;
+}
+
+@utility heading {
+  @apply font-display text-4xl font-extrabold tracking-tight md:text-5xl;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
